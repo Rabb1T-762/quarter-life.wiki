@@ -1,4 +1,4 @@
-Welcome to the quarter-life wiki!
+# Welcome to the quarter-life wiki!
 
 The documentation for the project is in the Documentation folder in the main branch. 
 
